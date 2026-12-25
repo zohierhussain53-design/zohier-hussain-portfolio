@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual excavator general arrangement drawing</title>
+  <desc id="desc">Undimensioned side, top and front views of a tracked excavator, with a note to verify dimensions from the source CAD assembly.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d9e2df" stroke-width=".7"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#168d85"/></marker>
+    <style>
+      .ink{stroke:#17282a;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.fine{stroke:#53696a;stroke-width:1.1;fill:none}.dash{stroke:#698181;stroke-width:1;stroke-dasharray:6 5;fill:none}.accent{stroke:#168d85;stroke-width:2;fill:none}.label{font:12px 'Arial',sans-serif;fill:#34494a;letter-spacing:.7px}.small{font:10px 'Arial',sans-serif;fill:#526667;letter-spacing:.4px}.title{font:700 18px 'Arial',sans-serif;fill:#17282a;letter-spacing:1px}.view{font:700 11px 'Arial',sans-serif;fill:#168d85;letter-spacing:1.2px}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="#f8faf8"/><rect x="32" y="32" width="1136" height="696" fill="url(#grid)" stroke="#23393a" stroke-width="2"/>
+  <path d="M32 89H1168M32 635H1168" stroke="#23393a" stroke-width="1.5"/>
+  <text x="54" y="68" class="title">TRACKED EXCAVATOR — GENERAL ARRANGEMENT</text><text x="1138" y="67" text-anchor="end" class="small">CONCEPT / REVIEW DRAWING</text>
+
+  <text x="58" y="119" class="view">01 / SIDE ELEVATION</text>
+  <path d="M89 405H1110" class="dash"/>
+  <!-- track frame -->
+  <path d="M515 354Q525 330 555 330H785Q817 335 835 357L856 413Q850 447 821 458H525Q496 447 497 414Z" fill="#dbe1dd" class="ink"/>
+  <path d="M526 360Q543 344 565 344H786Q803 347 817 365L833 408Q832 432 809 443H530Q515 433 515 414Z" fill="#f8faf8" class="fine"/>
+  <g fill="#b4bfba" stroke="#263a3c" stroke-width="1.8"><circle cx="545" cy="408" r="29"/><circle cx="797" cy="408" r="29"/><circle cx="608" cy="408" r="17"/><circle cx="665" cy="408" r="17"/><circle cx="722" cy="408" r="17"/><circle cx="545" cy="408" r="9"/><circle cx="797" cy="408" r="9"/></g>
+  <path d="M521 365 813 365M515 430 827 430" class="fine"/>
+  <g stroke="#53696a" stroke-width="1.1"><path d="M534 361v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m22 11v-11m-280 92v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11m22-11v11"/></g>
+  <!-- house/counterweight/cab -->
+  <path d="M548 330 557 273Q561 251 588 242L716 241Q747 248 758 270L772 342H551Z" fill="#b5c64a" class="ink"/>
+  <path d="M574 267Q580 251 599 250L631 250 627 316H566Z" fill="#243638" class="ink"/>
+  <path d="M638 250H704Q725 255 737 273L748 315H636Z" fill="#cad6d0" class="ink"/>
+  <path d="M644 258H700Q715 263 722 277L731 307H644Z" fill="#a7bfbc" class="fine"/>
+  <path d="M636 250 635 316M651 319H758" class="fine"/>
+  <path d="M759 281 823 290 827 326 771 335Z" fill="#b5c64a" class="ink"/><path d="M784 287 815 292 818 322 786 326Z" fill="#d0d8d1" class="fine"/>
+  <!-- boom, arm, cylinders and bucket -->
+  <path d="M589 273Q533 229 472 210L279 166Q250 161 237 181L218 205 473 251Q523 260 557 309Z" fill="#bac84e" class="ink"/>
+  <path d="M574 283 507 251 300 211" class="fine"/>
+  <path d="M474 217 347 192 279 237 450 280Q481 283 506 264Z" fill="#b5c64a" class="ink"/>
+  <path d="M442 248 315 222M321 218 286 236" class="fine"/>
+  <path d="M248 192 206 185 184 198 197 220 225 221 243 207Z" fill="#aeb9b3" class="ink"/>
+  <path d="M184 198 151 217 166 246 198 221" fill="#8e9a93" class="ink"/>
+  <path d="M197 220 180 248 162 246 151 218M179 248 194 267 218 260 198 221" class="ink" fill="#8e9a93"/>
+  <path d="M268 182 401 209" stroke="#344749" stroke-width="6" stroke-linecap="round"/><path d="M282 190 399 216" stroke="#bec9c3" stroke-width="2"/>
+  <path d="M382 202 452 216" stroke="#344749" stroke-width="5" stroke-linecap="round"/><path d="M396 208 452 220" stroke="#c4cec9" stroke-width="2"/>
+  <g fill="#17282a" stroke="#f6f8f5" stroke-width="1.5"><circle cx="243" cy="191" r="7"/><circle cx="459" cy="232" r="8"/><circle cx="530" cy="248" r="8"/><circle cx="571" cy="288" r="8"/><circle cx="507" cy="259" r="7"/></g>
+  <path d="M112 457H858" class="fine"/><path d="M112 448v18m746-18v18" class="fine"/>
+  <text x="97" y="486" class="small">SIDE PROFILE / PIN POSITIONS, BOOM REACH, TRACK WIDTH AND CLEARANCES TO BE TAKEN FROM SOURCE CAD</text>
+  <path d="M410 286 359 315H292" class="accent"/><text x="287" y="311" text-anchor="end" class="label">BOOM / ARM</text>
+  <path d="M715 278 777 214H866" class="accent"/><text x="871" y="218" class="label">CAB / UPPER STRUCTURE</text>
+  <path d="M704 430 740 476H859" class="accent"/><text x="865" y="480" class="label">TRACK FRAME</text>
+  <path d="M174 240 126 276H69" class="accent"/><text x="64" y="280" text-anchor="end" class="label">BUCKET</text>
+
+  <path d="M32 514H1168" stroke="#b7c3be"/>
+  <text x="58" y="545" class="view">02 / TOP VIEW — SCHEMATIC</text>
+  <path d="M98 573H550V614H98Z" fill="#dbe1dd" class="ink"/><path d="M125 580H524V607H125Z" fill="#f8faf8" class="fine"/>
+  <path d="M237 567 397 567 426 582 426 607 397 621 237 621 209 607 209 582Z" fill="#b5c64a" class="ink"/>
+  <path d="M262 570H326V618H262Z" fill="#a7bfbc" class="ink"/><path d="M247 576H256M334 576H368" class="fine"/>
+  <text x="102" y="628" class="small">TRACK GAUGE / LENGTH AND COUNTERWEIGHT OUTLINE — VERIFY</text>
+
+  <text x="625" y="545" class="view">03 / FRONT VIEW — SCHEMATIC</text>
+  <path d="M674 573Q688 558 718 558H1004Q1032 561 1044 580L1053 612H665Z" fill="#dbe1dd" class="ink"/>
+  <path d="M728 558 740 536H965L985 558Z" fill="#b5c64a" class="ink"/><path d="M799 536 812 510H913L929 536Z" fill="#a7bfbc" class="ink"/><path d="M819 515H906L917 532H812Z" fill="#dce5e0" class="fine"/>
+  <path d="M686 583H1033M692 600H1038" class="fine"/>
+  <text x="667" y="628" class="small">TRACK WIDTH / CAB ENVELOPE / LIFT POINTS — VERIFY</text>
+
+  <rect x="32" y="635" width="1136" height="93" fill="#edf1ed" stroke="#23393a"/>
+  <path d="M777 635V728M950 635V728" stroke="#859794"/>
+  <text x="54" y="662" class="view">DESIGN NOTE</text>
+  <text x="54" y="684" class="label">Conceptual portfolio illustration based on a supplied 3D assembly screenshot.</text>
+  <text x="54" y="704" class="label">Not a manufacturing / inspection drawing. Verify dimensions, tolerances and interfaces in CAD.</text>
+  <text x="801" y="660" class="small">DRAWING STATUS</text><text x="801" y="687" class="title" style="font-size:14px">DIMENSIONS PENDING</text>
+  <text x="971" y="660" class="small">SHEET</text><text x="971" y="691" class="title" style="font-size:22px">GA / 01</text>
+</svg>

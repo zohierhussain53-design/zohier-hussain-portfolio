@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#10191b"/>
+  <path d="M50 70H1150M50 560H1150" stroke="#354548"/>
+  <text x="68" y="116" fill="#43d8c2" font-family="monospace" font-size="20">MECHANICAL DESIGN / ROBOTICS / AEROSPACE</text>
+  <text x="66" y="260" fill="#f3f2eb" font-family="Arial,sans-serif" font-size="68" font-weight="700">ZOHIER HUSSAIN</text>
+  <text x="68" y="350" fill="#dcff54" font-family="Arial,sans-serif" font-size="42" font-weight="700">Mechanical Design Engineer</text>
+  <text x="70" y="430" fill="#a8b7b0" font-family="monospace" font-size="21">SOLIDWORKS / ANALYSIS / HVAC / MANUFACTURING</text>
+  <path d="M790 550 972 320 1138 365 956 590z" fill="none" stroke="#43d8c2" stroke-width="3"/>
+  <path d="M821 506h190M848 472h190M875 438h190M902 404h190" stroke="#ff885e" stroke-width="10"/>
+  <circle cx="1062" cy="156" r="74" fill="none" stroke="#dcff54" stroke-opacity=".45" stroke-width="2"/><circle cx="1062" cy="156" r="8" fill="#dcff54"/>
+</svg>

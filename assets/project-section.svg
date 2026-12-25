@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="t d">
+  <title id="t">Building services coordination section</title><desc id="d">A building section showing risers, ducts, floors and service clearances.</desc>
+  <defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#dcff54" stroke-opacity=".11"/></pattern></defs>
+  <rect width="900" height="440" fill="#172326"/><rect width="900" height="440" fill="url(#g)"/>
+  <path d="M181 67h433v300H181z" fill="#1c2b2e" stroke="#8aa19a" stroke-width="2"/>
+  <path d="M181 127h433M181 187h433M181 247h433M181 307h433" stroke="#8aa19a" stroke-width="3"/>
+  <path d="M205 121h83v-17h106v17h86" fill="none" stroke="#ff885e" stroke-width="9"/><path d="M205 181h94v-18h98v18h83" fill="none" stroke="#ff885e" stroke-width="9"/>
+  <path d="M225 181v-50m314 50v-50M225 241v-50m314 50v-50M225 301v-50m314 50v-50" stroke="#ff885e" stroke-width="6"/>
+  <path d="M467 340V92m20 248V92" stroke="#43d8c2" stroke-width="5"/><path d="M508 340V92m20 248V92" stroke="#dcff54" stroke-width="5" stroke-dasharray="5 7"/>
+  <g fill="#dcff54"><circle cx="478" cy="116" r="6"/><circle cx="478" cy="176" r="6"/><circle cx="478" cy="236" r="6"/><circle cx="478" cy="296" r="6"/></g>
+  <g fill="#a7bbb3" font-family="monospace" font-size="10"><text x="628" y="111">LEVEL 04</text><text x="628" y="171">LEVEL 03</text><text x="628" y="231">LEVEL 02</text><text x="628" y="291">LEVEL 01</text><text x="515" y="382">CHWS</text><text x="554" y="382">CHWR</text></g>
+  <path d="M110 367h569" stroke="#637a73"/><path d="M128 357v20m108-20v20m108-20v20m108-20v20m108-20v20" stroke="#637a73"/>
+  <path d="M699 99h87v240h-87z" fill="#10191b" stroke="#dcff54" stroke-dasharray="5 6"/><text x="742" y="218" text-anchor="middle" fill="#dcff54" font-family="monospace" font-size="10" transform="rotate(-90 742 218)">SERVICE CLEARANCE / ACCESS</text>
+  <text x="91" y="401" fill="#849790" font-family="monospace" font-size="9">SECTION / RISER / BEAM &amp; CEILING INTERFACE</text>
+</svg>
