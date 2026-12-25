@@ -5,6 +5,7 @@
 
   const name = data.name || "YOUR NAME";
   setText("hero-name", name.toUpperCase());
+  setText("hero-role", data.role || "Mechanical Design Engineer");
   setText("hero-location", data.location || "YOUR CITY, COUNTRY");
   setText("hero-focus", data.focus || "MECHANICAL DESIGN / CAD");
   setText("hero-open", data.openTo || "Add target role or project type");
@@ -67,7 +68,12 @@
       });
       card.append(gallery);
     }
-    card.append(type, title, description, tags);
+    const link = make("a", "project-link");
+    link.href = project.image || "assets/project-duct.svg";
+    link.target = "_blank";
+    link.rel = "noreferrer";
+    link.innerHTML = `View project image <span aria-hidden="true">↗</span>`;
+    card.append(type, title, description, tags, link);
     projectGrid?.append(card);
   });
 
@@ -164,6 +170,7 @@
     menuButton?.setAttribute("aria-label", "Open navigation");
   }));
 
+  document.querySelectorAll('.section-heading, .experience-heading, .expertise-top, .approach-heading, .about-copy, .contact-section h2, .contact-copy, .contact-actions, .proof-strip > div, .signal-track').forEach(el=>el.classList.add('reveal'));
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if ("IntersectionObserver" in window && !reducedMotion) {
     const observer = new IntersectionObserver((entries) => {
